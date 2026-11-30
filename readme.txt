@@ -1,16 +1,19 @@
 === Meks Smart Author Widget ===
+Requires PHP: 8.3.28
 Contributors: mekshq
 Donate link: https://mekshq.com/
 Tags: author, user, avatar, profile, widget 
-Requires at least: 3.0
-Tested up to: 6.6
-Stable tag: 1.1.5
+Requires at least: 6.8.3
+Tested up to: 7.1.5
+Stable tag: 1.1.5.1
 License: GPLv3
-License URI: http://www.gnu.org/licenses/gpl.html
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
 Easily display your author/user profile info inside WordPress widget.
 
 == Description ==
+
+Afterware updated this readme on 2026-11-17. This is an independent Afterware-maintained fork. It is not endorsed by or affiliated with the original author.
 
 Simple plugin which allows you to display author/user info inside WordPress widget. Smart feature of this plugin is user/author "auto detection" which means that it can optionally show author of current post on single post templates or on specific author archive.
 

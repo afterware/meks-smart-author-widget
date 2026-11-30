@@ -1,10 +1,15 @@
 <?php 
 /*
-Plugin Name: Meks Smart Author Widget
-Plugin URI: https://mekshq.com
+Plugin Name: Meks Smart Author Widget (Afterware maintained)
+Plugin URI: https://afterware.io/plugins/meks-smart-author-widget
 Description: Easily display your author/user profile info inside WordPress widget. Smart feature of this plugin is user/author "auto detection" which means that it can optionaly show author of current post on single post templates or on specific author archive.
 Author: Meks
-Version: 1.1.5
+Version: 1.1.5.1
+Afterware Changes: Modified by Afterware on 2026-11-17.
+Update URI: https://updates.afterware.io/meks-smart-author-widget
+License: GPL-3.0-only
+Requires at least: 6.8.3
+Requires PHP: 8.3.28
 Author URI: https://mekshq.com
 Text Domain: meks-smart-author-widget
 Domain Path: /languages

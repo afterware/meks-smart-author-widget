@@ -218,10 +218,7 @@ class MKS_Author_Widget extends WP_Widget {
 	*/
 	public	function is_co_authors_active() {
 
-		if ( in_array( 'co-authors-plus/co-authors-plus.php', apply_filters( 'active_plugins', get_option( 'active_plugins' ) ) ) ) {
-			return true;
-		}
-		return false;
+		return function_exists( 'get_coauthors' );
 	}
 
 
